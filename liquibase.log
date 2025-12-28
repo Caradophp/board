@@ -1,0 +1,60 @@
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading resource: db/changelog/migrations/db-changelog-202512271840.sql
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading resource: db/changelog/migrations/db-changelog-202512271930.sql
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading resource: db/changelog/migrations/db-changelog-202512271951.sql
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading resource: db/changelog/migrations/db-changelog-202512271957.sql
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading from board.DATABASECHANGELOG
+dez. 27, 2025 8:06:10 PM liquibase.lockservice
+INFORMAÇÕES: Successfully acquired change log lock
+dez. 27, 2025 8:06:10 PM liquibase.command
+INFORMAÇÕES: Using deploymentId: 6876770686
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Reading from board.DATABASECHANGELOG
+Running Changeset: db/changelog/migrations/db-changelog-202512271930.sql::202512271930::luciano
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Custom SQL executed
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: ChangeSet db/changelog/migrations/db-changelog-202512271930.sql::202512271930::luciano ran successfully in 51ms
+Running Changeset: db/changelog/migrations/db-changelog-202512271951.sql::202512271951::luciano
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Custom SQL executed
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: ChangeSet db/changelog/migrations/db-changelog-202512271951.sql::202512271951::luciano ran successfully in 55ms
+Running Changeset: db/changelog/migrations/db-changelog-202512271957.sql::202512271957::luciano
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: Custom SQL executed
+dez. 27, 2025 8:06:10 PM liquibase.changelog
+INFORMAÇÕES: ChangeSet db/changelog/migrations/db-changelog-202512271957.sql::202512271957::luciano ran successfully in 47ms
+
+UPDATE SUMMARY
+Run:                          3
+Previously run:               1
+Filtered out:                 0
+-------------------------------
+Total change sets:            4
+
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: UPDATE SUMMARY
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: Run:                          3
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: Previously run:               1
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: Filtered out:                 0
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: -------------------------------
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: Total change sets:            4
+dez. 27, 2025 8:06:10 PM liquibase.util
+INFORMAÇÕES: Update summary generated
+dez. 27, 2025 8:06:10 PM liquibase.command
+INFORMAÇÕES: Update command completed successfully.
+Liquibase: Update has been successful. Rows affected: 3
+dez. 27, 2025 8:06:10 PM liquibase.lockservice
+INFORMAÇÕES: Successfully released change log lock
+dez. 27, 2025 8:06:10 PM liquibase.command
+INFORMAÇÕES: Command execution complete
